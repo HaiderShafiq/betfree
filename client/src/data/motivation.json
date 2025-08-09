@@ -1,0 +1,115 @@
+{
+  "quotes": [
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "content": "The best time to plant a tree was 20 years ago. The second best time is now. Your recovery journey starts with today's choice.",
+      "author": "Recovery Wisdom"
+    },
+    {
+      "id": "quote-2", 
+      "type": "quote",
+      "content": "Recovery is not a destination, it's a way of life. Every day you choose not to gamble, you're choosing your freedom, your family, and your future.",
+      "author": "BetFree Community"
+    },
+    {
+      "id": "quote-3",
+      "type": "quote", 
+      "content": "You are stronger than your urges. You are bigger than your addiction. You are worth fighting for.",
+      "author": "Daily Affirmation"
+    },
+    {
+      "id": "quote-4",
+      "type": "quote",
+      "content": "Every gamble-free day is a victory. Celebrate the small wins, they add up to life-changing transformation.",
+      "author": "Recovery Coach"
+    },
+    {
+      "id": "quote-5",
+      "type": "quote",
+      "content": "The money you don't gamble today is money you keep for your dreams tomorrow.",
+      "author": "Financial Freedom"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "type": "fact",
+      "content": "Research shows that people who track their recovery progress are 65% more likely to maintain long-term sobriety from gambling addiction.",
+      "source": "Addiction Recovery Studies, 2023"
+    },
+    {
+      "id": "fact-2",
+      "type": "fact", 
+      "content": "The average person with gambling addiction loses $55,000 before seeking help. Every day of recovery saves an average of $150.",
+      "source": "National Council on Problem Gambling"
+    },
+    {
+      "id": "fact-3",
+      "type": "fact",
+      "content": "Having an accountability partner increases recovery success rates by 42% compared to going it alone.",
+      "source": "Behavioral Psychology Research, 2024"
+    },
+    {
+      "id": "fact-4",
+      "type": "fact",
+      "content": "Urges typically last 15-20 minutes. Each time you resist an urge, your brain gets stronger at resisting future urges.",
+      "source": "Neuroscience of Addiction Recovery"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-1",
+      "type": "story",
+      "title": "From Rock Bottom to 2 Years Clean",
+      "content": "I lost my house, my car, and nearly my family. But 730 days ago, I made a choice. Today, I've rebuilt my credit, bought a new home, and my relationship with my kids is stronger than ever. If I can do it, you can too.",
+      "author": "Sarah M., 2 years gambling-free"
+    },
+    {
+      "id": "story-2",
+      "type": "story",
+      "title": "The Day That Changed Everything",
+      "content": "I was sitting in my car outside the casino, about to go in and lose my rent money. Instead, I called my sister. That phone call saved my life. Now I help others make that same call.",
+      "author": "Mike R., 18 months gambling-free"
+    },
+    {
+      "id": "story-3",
+      "type": "story", 
+      "title": "Finding Joy in Simple Things",
+      "content": "I used to think I needed the thrill of gambling to feel alive. Now I find joy in cooking dinner with my wife, playing with my dog, reading a good book. Real life is better than any jackpot.",
+      "author": "David L., 3 years gambling-free"
+    }
+  ],
+  "dailyTips": [
+    "Remember your 'why' - the reason you decided to quit gambling in the first place.",
+    "When you feel an urge, pause and take 10 deep breaths. Urges are temporary, but recovery is permanent.",
+    "Calculate how much money you've saved by not gambling. Put that money toward a meaningful goal.",
+    "Call or text someone who supports your recovery when you're struggling.",
+    "Replace gambling time with a healthy activity you enjoy.",
+    "Read recovery stories from others who have overcome gambling addiction.",
+    "Practice gratitude by listing three things you're thankful for today.",
+    "Visualize your life one year from now, free from gambling addiction.",
+    "Remember that every day without gambling is a victory worth celebrating.",
+    "Focus on progress, not perfection. Recovery is a journey with ups and downs.",
+    "Avoid triggers like gambling apps, websites, or locations when possible.",
+    "Build a routine that keeps you busy during your highest-risk times.",
+    "Connect with others in recovery through support groups or online communities.",
+    "Practice mindfulness or meditation to manage stress without gambling.",
+    "Keep a recovery journal to track your thoughts and progress.",
+    "Exercise or go for a walk when you feel restless or anxious.",
+    "Remind yourself that the house always wins - except when you don't play.",
+    "Set small, achievable goals and celebrate when you reach them.",
+    "Learn about the psychology of gambling to understand your triggers better.",
+    "Create a support network of family and friends who understand your journey.",
+    "Use the money you would have gambled to treat yourself to something special.",
+    "Practice saying 'no' to gambling invitations before you're in the situation.",
+    "Remember that seeking help is a sign of strength, not weakness.",
+    "Develop new hobbies and interests to fill the time you used to spend gambling.",
+    "Trust the process - recovery gets easier with time and practice.",
+    "You are not defined by your past gambling, but by your choice to recover.",
+    "Every urge you resist makes you stronger for the next one.",
+    "Your family and loved ones believe in you, even when you don't believe in yourself.",
+    "Recovery is the best investment you'll ever make in your future.",
+    "You have everything within you to succeed in your recovery journey."
+  ]
+}
