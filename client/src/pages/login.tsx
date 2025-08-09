@@ -98,7 +98,7 @@ export default function LoginPage() {
 
     signupMutation.mutate({
       ...signupData,
-      startDate: calculatedStartDate,
+      startDate: calculatedStartDate.toISOString(),
     });
   };
 

@@ -7,7 +7,7 @@ export interface LoginCredentials {
 }
 
 export interface SignupData extends LoginCredentials {
-  startDate: Date;
+  startDate: string;
   motivationMessage?: string;
 }
 

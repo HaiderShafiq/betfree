@@ -56,7 +56,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Auth routes
   app.post("/api/auth/signup", async (req, res) => {
     try {
-      const userData = insertUserSchema.parse(req.body);
+      // Transform startDate if it's a string
+      const bodyData = {
+        ...req.body,
+        startDate: typeof req.body.startDate === 'string' ? new Date(req.body.startDate) : req.body.startDate
+      };
+      
+      const userData = insertUserSchema.parse(bodyData);
       
       // Check if user already exists
       const existingUser = await storage.getUserByEmail(userData.email);
@@ -76,7 +82,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
       req.session.userId = user.id;
       res.json({ user: { id: user.id, email: user.email } });
     } catch (error) {
-      res.status(400).json({ message: "Invalid user data", error });
+      console.error("Signup error:", error);
+      res.status(400).json({ message: "Invalid user data", error: error.message });
     }
   });
 

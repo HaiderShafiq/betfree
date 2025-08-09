@@ -1,0 +1,43 @@
+/* Vibrant color updates for BetFree */
+
+:root {
+  /* Main brand colors - more vibrant */
+  --primary: hsl(142 86% 28%);
+  --secondary: hsl(270 95% 65%);
+  --accent: hsl(39 100% 57%);
+  
+  /* Ring and borders */
+  --ring: hsl(142 86% 28%);
+  
+  /* Chart colors - more vibrant */
+  --chart-1: hsl(203 88% 53%);
+  --chart-2: hsl(160 100% 36%);
+  --chart-3: hsl(42 92% 56%);
+  --chart-4: hsl(147 78% 42%);
+  --chart-5: hsl(341 75% 51%);
+  
+  /* Sidebar colors */
+  --sidebar-primary: hsl(142 86% 28%);
+  --sidebar-accent: hsl(39 100% 90%);
+  --sidebar-accent-foreground: hsl(142 86% 28%);
+  --sidebar-ring: hsl(142 86% 28%);
+}
+
+.dark {
+  /* Same vibrant colors for dark mode */
+  --primary: hsl(142 86% 28%);
+  --secondary: hsl(270 95% 65%);
+  --accent: hsl(39 100% 57%);
+  --ring: hsl(142 86% 28%);
+  
+  --chart-1: hsl(203 88% 53%);
+  --chart-2: hsl(160 100% 36%);
+  --chart-3: hsl(42 92% 56%);
+  --chart-4: hsl(147 78% 42%);
+  --chart-5: hsl(341 75% 51%);
+  
+  --sidebar-primary: hsl(142 86% 28%);
+  --sidebar-accent: hsl(39 100% 15%);
+  --sidebar-accent-foreground: hsl(39 100% 57%);
+  --sidebar-ring: hsl(142 86% 28%);
+}
