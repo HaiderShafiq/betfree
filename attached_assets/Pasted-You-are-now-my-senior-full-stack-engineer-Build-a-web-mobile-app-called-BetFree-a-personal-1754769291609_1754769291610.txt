@@ -1,0 +1,53 @@
+You are now my senior full-stack engineer.  
+Build a web + mobile app called “BetFree” — a personal companion app to help people quit gambling.  
+Use React (frontend) + Node.js with Express (backend) + Supabase (auth + DB). Do not add features unless explicitly specified.
+
+---
+
+1. **Auth & Onboarding**
+   - Email/password signup and login via Supabase.
+   - On first login, ask user: "How long have you been gambling-free?" and save this as `start_date` in the users table.
+   - Store user profile with: id, email, start_date, motivation_message.
+
+2. **Home Screen**
+   - Show a large counter of **"Days Gamble-Free"** (calculated from `start_date`).
+   - Show today’s motivational tip (pulled from a static JSON of 30+ anti-gambling tips).
+
+3. **Motivation Library**
+   - Page: `/motivation`
+   - List motivational quotes, anti-gambling facts, and success stories (static content stored in JSON).
+   - Allow user to favorite a quote — favorites stored in Supabase table `favorites`.
+
+4. **Urge Tracker**
+   - Page: `/urge-tracker`
+   - Form with: date, time, intensity (1–10), trigger (dropdown: boredom, stress, friends, other), notes.
+   - Save to Supabase table `urges` with user_id.
+   - On dashboard, show a chart of urges over the last 30 days (use Chart.js).
+
+5. **Accountability Partner**
+   - Page: `/accountability`
+   - Let user invite a trusted friend via email (just store their email in Supabase table `accountability_partners`).
+   - When user logs an urge, send a simple email via backend to their partner: “User [name] just logged a gambling urge. Support them now.”
+
+6. **Streak Recovery**
+   - If user logs an “I relapsed” event, backend updates `start_date` to today and increments a `relapses` counter.
+   - Display on home screen: “Relapses: X” and reset day counter.
+
+7. **Settings**
+   - Allow user to update motivation message (displayed on dashboard).
+   - Allow deletion of account.
+
+8. **Backend**
+   - Use Express routes for: auth handling (via Supabase), urges CRUD, favorites CRUD, accountability email sending.
+   - All API keys stored securely in `.env`.
+
+9. **Environment Config**
+   - `.env.example` must include: SUPABASE_URL, SUPABASE_KEY, OPENAI_API_KEY (future feature), EMAIL_SMTP, EMAIL_USER, EMAIL_PASS.
+
+10. **No extra features, no styling beyond functional layouts.**
+    - Basic responsive design so it works on mobile and desktop.
+    - Output must include README with setup instructions and how to run locally.
+
+---
+
+Goal: Fully working app ready to wrap in Capacitor for iOS/Android store submission.
