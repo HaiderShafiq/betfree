@@ -114,23 +114,27 @@ export default function LoginPage() {
 
   if (isOnboarding) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-primary-50 to-blue-50 flex items-center justify-center p-4">
-        <Card className="w-full max-w-md">
-          <CardContent className="pt-6">
+      <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-purple-50 to-amber-50 flex items-center justify-center p-4">
+        <Card className="w-full max-w-md shadow-xl border-2 border-gradient-to-r from-emerald-200 to-purple-200">
+          <CardContent className="pt-6 bg-gradient-to-br from-white to-emerald-50">
             <div className="text-center mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-2">Welcome to Your Recovery Journey</h2>
-              <p className="text-gray-600">Let's set up your profile to track your progress</p>
+              <div className="w-16 h-16 bg-gradient-to-br from-emerald-500 to-purple-600 rounded-full mx-auto mb-4 flex items-center justify-center">
+                <Heart className="w-8 h-8 text-white" />
+              </div>
+              <h2 className="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-purple-600 bg-clip-text text-transparent mb-2">Welcome to Your Recovery Journey</h2>
+              <p className="text-emerald-700 font-medium">Let's set up your profile to track your progress</p>
             </div>
 
             <form onSubmit={signupForm.handleSubmit(onSignup)} className="space-y-6">
               <div>
-                <Label htmlFor="signup-email">Email</Label>
+                <Label htmlFor="signup-email" className="text-emerald-700 font-semibold">Email</Label>
                 <Input
                   id="signup-email"
                   type="email"
                   data-testid="input-signup-email"
                   {...signupForm.register("email")}
                   placeholder="Enter your email"
+                  className="border-2 border-emerald-200 focus:border-emerald-400 focus:ring-emerald-200"
                 />
                 {signupForm.formState.errors.email && (
                   <p className="text-sm text-red-600 mt-1">{signupForm.formState.errors.email.message}</p>
@@ -138,13 +142,14 @@ export default function LoginPage() {
               </div>
 
               <div>
-                <Label htmlFor="signup-password">Password</Label>
+                <Label htmlFor="signup-password" className="text-purple-700 font-semibold">Password</Label>
                 <Input
                   id="signup-password"
                   type="password"
                   data-testid="input-signup-password"
                   {...signupForm.register("password")}
                   placeholder="Create a password"
+                  className="border-2 border-purple-200 focus:border-purple-400 focus:ring-purple-200"
                 />
                 {signupForm.formState.errors.password && (
                   <p className="text-sm text-red-600 mt-1">{signupForm.formState.errors.password.message}</p>
@@ -152,13 +157,14 @@ export default function LoginPage() {
               </div>
 
               <div>
-                <Label htmlFor="confirm-password">Confirm Password</Label>
+                <Label htmlFor="confirm-password" className="text-purple-700 font-semibold">Confirm Password</Label>
                 <Input
                   id="confirm-password"
                   type="password"
                   data-testid="input-confirm-password"
                   {...signupForm.register("confirmPassword")}
                   placeholder="Confirm your password"
+                  className="border-2 border-purple-200 focus:border-purple-400 focus:ring-purple-200"
                 />
                 {signupForm.formState.errors.confirmPassword && (
                   <p className="text-sm text-red-600 mt-1">{signupForm.formState.errors.confirmPassword.message}</p>
@@ -166,7 +172,7 @@ export default function LoginPage() {
               </div>
 
               <div>
-                <Label htmlFor="gambling-free-days">How long have you been gambling-free?</Label>
+                <Label htmlFor="gambling-free-days" className="text-amber-700 font-semibold">How long have you been gambling-free?</Label>
                 <Select
                   value={signupForm.watch("gamblingFreeDays")}
                   onValueChange={(value) => {
@@ -191,24 +197,26 @@ export default function LoginPage() {
 
               {showCustomDate && (
                 <div>
-                  <Label htmlFor="start-date">Select your quit date</Label>
+                  <Label htmlFor="start-date" className="text-amber-700 font-semibold">Select your quit date 📅</Label>
                   <Input
                     id="start-date"
                     type="date"
                     data-testid="input-start-date"
                     {...signupForm.register("startDate")}
+                    className="border-2 border-amber-200 focus:border-amber-400 focus:ring-amber-200"
                   />
                 </div>
               )}
 
               <div>
-                <Label htmlFor="motivation-message">What motivates you to stay gambling-free?</Label>
+                <Label htmlFor="motivation-message" className="text-emerald-700 font-semibold">What motivates you to stay gambling-free? 💪</Label>
                 <Textarea
                   id="motivation-message"
                   data-testid="textarea-motivation"
                   {...signupForm.register("motivationMessage")}
                   placeholder="e.g., My family, financial freedom, peace of mind..."
                   rows={3}
+                  className="border-2 border-emerald-200 focus:border-emerald-400 focus:ring-emerald-200"
                 />
               </div>
 
@@ -216,16 +224,17 @@ export default function LoginPage() {
                 <Button
                   type="submit"
                   data-testid="button-complete-onboarding"
-                  className="flex-1 bg-primary-500 hover:bg-primary-600"
+                  className="flex-1 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-semibold shadow-lg transform hover:scale-105 transition-all duration-200"
                   disabled={signupMutation.isPending}
                 >
-                  {signupMutation.isPending ? "Creating Account..." : "Start My Journey"}
+                  {signupMutation.isPending ? "Creating Account..." : "🚀 Start My Journey"}
                 </Button>
                 <Button
                   type="button"
                   variant="outline"
                   onClick={handleBackToLogin}
                   data-testid="button-back-to-login"
+                  className="border-2 border-purple-300 text-purple-600 hover:bg-purple-50 font-medium"
                 >
                   Back
                 </Button>
@@ -238,26 +247,27 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-primary-50 to-blue-50 flex items-center justify-center p-4">
-      <Card className="w-full max-w-md">
-        <CardContent className="pt-6">
+    <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-purple-50 to-amber-50 flex items-center justify-center p-4">
+      <Card className="w-full max-w-md shadow-xl border-2 border-gradient-to-r from-emerald-200 to-purple-200">
+        <CardContent className="pt-6 bg-gradient-to-br from-white to-purple-50">
           <div className="text-center mb-8">
-            <div className="w-16 h-16 bg-primary-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 bg-gradient-to-br from-emerald-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
               <Heart className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-2xl font-bold text-gray-900 mb-2">Welcome to BetFree</h1>
-            <p className="text-gray-600">Your personal companion for gambling recovery</p>
+            <h1 className="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-purple-600 bg-clip-text text-transparent mb-2">Welcome to BetFree</h1>
+            <p className="text-purple-700 font-medium">Your personal companion for gambling recovery</p>
           </div>
 
           <form onSubmit={loginForm.handleSubmit(onLogin)} className="space-y-6">
             <div>
-              <Label htmlFor="email">Email</Label>
+              <Label htmlFor="email" className="text-purple-700 font-semibold">Email</Label>
               <Input
                 id="email"
                 type="email"
                 data-testid="input-email"
                 {...loginForm.register("email")}
                 placeholder="Enter your email"
+                className="border-2 border-purple-200 focus:border-purple-400 focus:ring-purple-200"
               />
               {loginForm.formState.errors.email && (
                 <p className="text-sm text-red-600 mt-1">{loginForm.formState.errors.email.message}</p>
@@ -265,13 +275,14 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <Label htmlFor="password">Password</Label>
+              <Label htmlFor="password" className="text-purple-700 font-semibold">Password</Label>
               <Input
                 id="password"
                 type="password"
                 data-testid="input-password"
                 {...loginForm.register("password")}
                 placeholder="Enter your password"
+                className="border-2 border-purple-200 focus:border-purple-400 focus:ring-purple-200"
               />
               {loginForm.formState.errors.password && (
                 <p className="text-sm text-red-600 mt-1">{loginForm.formState.errors.password.message}</p>
@@ -281,22 +292,22 @@ export default function LoginPage() {
             <Button
               type="submit"
               data-testid="button-sign-in"
-              className="w-full bg-primary-500 hover:bg-primary-600"
+              className="w-full bg-gradient-to-r from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-white font-semibold shadow-lg transform hover:scale-105 transition-all duration-200"
               disabled={loginMutation.isPending}
             >
-              {loginMutation.isPending ? "Signing In..." : "Sign In"}
+              {loginMutation.isPending ? "Signing In..." : "✨ Sign In"}
             </Button>
           </form>
 
           <div className="mt-6 text-center">
-            <p className="text-gray-600">
+            <p className="text-purple-700 font-medium">
               Don't have an account?{" "}
               <button
                 onClick={handleSignupClick}
                 data-testid="link-signup"
-                className="text-primary-500 font-medium hover:text-primary-600"
+                className="text-amber-600 font-bold hover:text-amber-700 underline decoration-2 decoration-amber-400 hover:decoration-amber-500 transition-colors"
               >
-                Sign up
+                Sign up for free
               </button>
             </p>
           </div>
