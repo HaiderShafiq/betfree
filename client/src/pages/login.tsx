@@ -86,14 +86,24 @@ export default function LoginPage() {
     const { confirmPassword, gamblingFreeDays, startDate, ...signupData } = data;
     
     let calculatedStartDate: Date;
+    
     if (gamblingFreeDays === "custom" && startDate) {
       calculatedStartDate = new Date(startDate);
     } else if (gamblingFreeDays === "0") {
       calculatedStartDate = new Date();
     } else {
       const daysAgo = parseInt(gamblingFreeDays);
-      calculatedStartDate = new Date();
-      calculatedStartDate.setDate(calculatedStartDate.getDate() - daysAgo);
+      if (isNaN(daysAgo)) {
+        calculatedStartDate = new Date(); // fallback to today
+      } else {
+        calculatedStartDate = new Date();
+        calculatedStartDate.setDate(calculatedStartDate.getDate() - daysAgo);
+      }
+    }
+
+    // Validate the date before converting to ISO string
+    if (isNaN(calculatedStartDate.getTime())) {
+      calculatedStartDate = new Date(); // fallback to today if invalid
     }
 
     signupMutation.mutate({
